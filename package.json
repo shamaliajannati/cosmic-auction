@@ -1,0 +1,12 @@
+{
+  "name": "mystery-auction",
+  "version": "1.0.0",
+  "main": "final-mystery.js",
+  "scripts": {
+    "start": "node final-mystery.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}
