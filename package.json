@@ -1,9 +1,10 @@
 {
-  "name": "mystery-auction",
+  "name": "cosmic-auction",
   "version": "1.0.0",
-  "main": "final-mystery.js",
+  "description": "Cosmic Auction House",
+  "main": "cosmic-auction.js",
   "scripts": {
-    "start": "node final-mystery.js"
+    "start": "node cosmic-auction.js"
   },
   "dependencies": {
     "express": "^4.18.2",
